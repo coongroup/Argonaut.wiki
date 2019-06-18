@@ -1,6 +1,6 @@
 # Welcome to the MS-Portal wiki
 <p align="center">
-    <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/WikiLanding.png" height="347" >
+    <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/WikiLanding.png" height="200" >
 </p>
 
 MS-Portal is a web-based utility which facilitates collaborative exploration of data online.
