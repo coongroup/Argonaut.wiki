@@ -8,5 +8,5 @@
 
 * [Upload Data to a Data Portal](https://github.com/coongroup/MS-Portal/wiki/Upload-Data-To-Portal)
 
-* [Invite Collaborators](https://github.com/coongroup/MS-Portal/wiki/Invite-Collaborators)a)
+* [Invite Collaborators](https://github.com/coongroup/MS-Portal/wiki/Invite-Collaborators)
 
