@@ -21,7 +21,9 @@ The `Data Upload` tab found on the portal administration page can be accessed by
 ### File Upload
 
 <p align="center">
-    <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataUploadPage.png" height="350" >
+    <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataUploadPage.png">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataUploadPage.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataUploadPage.png">
+    </a>
 </p>
 
 ---
@@ -38,7 +40,9 @@ The `Data Upload` tab found on the portal administration page can be accessed by
 ### Data Organization
 
 <p align="center">
-    <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataArrangementPage.png" height="675" >
+    <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataArrangementPage.png">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataArrangementPage.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataArrangementPage.png">
+    </a>
 </p>
 
 ---
@@ -61,14 +65,17 @@ The `Data Upload` tab found on the portal administration page can be accessed by
 - After the data columns are moved into the correct categories, **replicates must be grouped into conditions** in the quantitative value table as shown below. 
 
 <p align="center">
-    <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/GroupingReplicates.gif" height="675" >
+    <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/GroupingReplicates.gif">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/GroupingReplicates.gif" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/GroupingReplicates.gif">
+    </a>
 </p>
 
 ---
 ### Data Filtering
 
 <p align="center">
-    <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataFilteringPage.png" height="400" >
+    <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataFilteringPage.png">
+    <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataFilteringPage.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataFilteringPage.png">
 </p>
 
 - If a column of unique identifier data or metadata contains values which can be mapped back to the sample organism, specifying which values are pertinent here will permit downstream GO analysis.
@@ -79,5 +86,7 @@ The `Data Upload` tab found on the portal administration page can be accessed by
 ### The Full Process
 
 <p align="center">
-    <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/FullUploadProcess.gif" height="500" >
+    <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/FullUploadProcess.gif">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/FullUploadProcess.gif" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/FullUploadProcess.gif">
+    </a>
 </p>
