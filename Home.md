@@ -1,6 +1,6 @@
 # Welcome to the MS-Portal wiki
 <p align="center">
-    <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/WikiLanding.png" height="150" >
+    <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/WikiLanding.png">
 </p>
 
 MS-Portal is a web-based utility which facilitates collaborative exploration of Condition/Control-type mass spectrometry experiments. Spreadsheets of quantitative values can be uploaded and organized in a way that best describes your specific experimental setup. Brief statistical analysis is conducted on uploaded data to calculate the significance of molecular perturbations for each condition. These data can then be queried on-the-fly to conduct commonly conducted analyses inside the data portal, including volcano plots, GO enrichment, linear correlations, and others.
