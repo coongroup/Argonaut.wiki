@@ -18,26 +18,34 @@ MS-Portal utilizes a secure permission schema which allows users to share their 
 
 ### Sending An Invite
 
+---
+
+The collaborator invite page can be navigated to by selecting the *Invite Collaborators* tab at the top of the page. This bar is only shown on data portals which you have edit or owner permissions on. 
+
 <p align="center">
     <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/EditorBar_InviteHighlighted.png">
         <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/EditorBar_InviteHighlighted.png">
     </a>
 </p>
+
+---
+
+Clicking *Invite Collaborators* will take you to the below page. 
+
 <p align="center">
     <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/InvitePage.png">
         <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/InvitePage.png">
     </a>
 </p>
+
+---
+
 <p align="center">
     <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/InviteCollaborators.gif">
         <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/InviteCollaborators.gif">
     </a>
 </p>
----
 
-The collaborator invite page can be navigated to by selecting the *Invite Collaborators* tab at the top of the page. This bar is only shown on data portals which you have edit or owner permissions on. 
-
----
 ### Data Organization
 
 <p align="center">
