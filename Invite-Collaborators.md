@@ -28,9 +28,11 @@ The collaborator invite page can be navigated to by selecting the *Invite Collab
     </a>
 </p>
 
+Clicking *Invite Collaborators* link will take you to the below page. 
+
 ---
 
-Clicking *Invite Collaborators* will take you to the below page. 
+
 
 <p align="center">
     <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/InvitePage.png">
@@ -38,64 +40,34 @@ Clicking *Invite Collaborators* will take you to the below page.
     </a>
 </p>
 
+The invite page has three sections requiring input from you, the project administrator:
+* A text box for entering the email addresses.
+* A permission-level dropdown.
+* A text box for sending a personalized message to the invite recipients.
+
 ---
 
+### Adding Email Addresses
+
 <p align="center">
-    <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/InviteCollaborators.gif">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/InviteCollaborators.gif">
+    <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/AddCollaboratorEmails.gif">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/AddCollaboratorEmails.gif">
     </a>
 </p>
 
-### Data Organization
+The upper-left text box can be used to add collaborator email addresses. Entered email addresses will be validated for formatting errors, and invites for the project will be sent to the addresses.
+
+--- 
+
+### Setting Invite Permission Tiers
 
 <p align="center">
-    <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/InvitePage.png">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/InvitePage.png">
+    <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/CollaboratorPermissionLevels.png">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/CollaboratorPermissionLevels.png">
     </a>
 </p>
 
----
-
-- After uploading a spreadsheet, the middle section of the page containing tables allows a project administrator to organize the data columns inside the spreadsheet into three different categories:
-
-> Unique Identifiers - Gene names, Uniprot entries, ect.
-
-> Metadata - Extra data belonging to each biomolecule
-
-> Quantitative values - The biomolecule abundances for each replicate.
-
-- Each column contained in the spreadsheet can be manually transferred into one of the above three categories using the arrow buttons.
-
-
-
----
-### Grouping Replicates
-
-- After the data columns are moved into the correct categories, **replicates must be grouped into conditions** in the quantitative value table as shown below. 
-
-<p align="center">
-    <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/GroupingReplicates.gif">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/GroupingReplicates.gif" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/GroupingReplicates.gif">
-    </a>
-</p>
-
----
-### Data Filtering
-
-<p align="center">
-    <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataFilteringPage.png">
-    <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataFilteringPage.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataFilteringPage.png">
-</p>
-
-- If a column of unique identifier data or metadata contains values which can be mapped back to the sample organism, specifying which values are pertinent here will permit downstream GO analysis.
-
-- If your data contains missing values, it is possible to filter out rows where a set % of values are missing across your entire dataset. Additionally, our platform can log 2 transform uploaded quantitative values to better visualize your results. Missing values can also be optionally imputed using a left-censered imputation method described elsewhere in this Wiki.
-
----
-### The Full Process
-
-<p align="center">
-    <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/FullUploadProcess.gif">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/FullUploadProcess.gif" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/FullUploadProcess.gif">
-    </a>
-</p>
+Each sent invite will grant the recipient a single tier of permissions. The tiers are as follows:
+* **Read-Only** - The recipient of this invite code will get access to your data portal. They will be able to view all enabled analyses and will be able to download datasets and figures. They will not have access to any administrative functions.
+* **Read-Edit** - The recipient of this invite code will get access to your data portal. They will be able to view all enabled analyses and will be able to download datasets and figures. Users with this permission tier will have access to some data portal administrative functions. They will be able to upload new datasets, change project architecture, select new visualization options, and edit datasets. They will also be able to invite other collaborators. 
+* **Project Owner** - The recipient of this invite code will get all permissions from the above two tiers. They also gain the ability to delete data and to permanently delete a data portal.
