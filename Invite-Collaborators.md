@@ -8,13 +8,15 @@ MS-Portal utilizes a secure permission schema which allows users to share their 
 
 - [Sending an Invite](https://github.com/coongroup/MS-Portal/wiki/Invite-Collaborators#sending-an-invite)
 
-- [Permission Tiers](https://github.com/coongroup/MS-Portal/wiki/Invite-Collaborators#permission-tiers)
+- [Adding Email Addresses](https://github.com/coongroup/MS-Portal/wiki/Invite-Collaborators#adding-email-addresses)
 
-- [Read-only Permissions](https://github.com/coongroup/MS-Portal/wiki/Invite-Collaborators#read-only-permissions)
+- [Setting Invite Permission Tiers](https://github.com/coongroup/MS-Portal/wiki/Invite-Collaborators#setting-invite-permission-tiers)
 
-- [Read-Write Permissions](https://github.com/coongroup/MS-Portal/wiki/Invite-Collaborators#read-write-permissions)
+- [Writing an Invite Message](https://github.com/coongroup/MS-Portal/wiki/Invite-Collaborators#writing-an-invite-message)
 
-- [(Co-)Owner Permissions](https://github.com/coongroup/MS-Portal/wiki/Invite-Collaborators#(co-)owner-permissions)
+- [The Full Process](https://github.com/coongroup/MS-Portal/wiki/Invite-Collaborators#the-full-process)
+
+- [What Invitees Receive](https://github.com/coongroup/MS-Portal/wiki/Invite-Collaborators#what-invitees-receive)
 
 ### Sending An Invite
 
@@ -71,3 +73,37 @@ Each sent invite will grant the recipient a single tier of permissions. The tier
 * **Read-Only** - The recipient of this invite code will get access to your data portal. They will be able to view all enabled analyses and will be able to download datasets and figures. They will not have access to any administrative functions.
 * **Read-Edit** - The recipient of this invite code will get access to your data portal. They will be able to view all enabled analyses and will be able to download datasets and figures. Users with this permission tier will have access to some data portal administrative functions. They will be able to upload new datasets, change project architecture, select new visualization options, and edit datasets. They will also be able to invite other collaborators. 
 * **Project Owner** - The recipient of this invite code will get all permissions from the above two tiers. They also gain the ability to delete data and to permanently delete a data portal.
+
+---
+
+### Writing an Invite Message
+
+<p align="center">
+    <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/AddCollaboratorGreeting.gif">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/AddCollaboratorGreeting.gif">
+    </a>
+</p>
+
+A welcome message can be entered to your data portal's invitees introducing them to your particular project. 
+
+---
+
+### The Full Process
+
+<p align="center">
+    <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/InviteCollaborators.gif">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/InviteCollaborators.gif">
+    </a>
+</p>
+
+---
+
+### What Invitees Receive
+
+<p align="center">
+    <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/CollaboratorEmail.gif">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/CollaboratorEmail.gif">
+    </a>
+</p>
+
+The email addresses that you enter into the form will receive a message following the above format. In short, this message will contain an introduction to the MS-Portal platform, a unique 20 digit alphanumeric code (removed in the above example), and the invite message that was included in the invite. The link at the bottom of the email will take the collaborator to you data portal if it is publicly accessible. There they will be able to log in and enter their unique code to gain access and the associate data portal permissions. 
