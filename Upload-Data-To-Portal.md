@@ -8,21 +8,21 @@ The `Data Upload` tab found on the portal administration page can be accessed by
 
 - [File Upload](https://github.com/coongroup/MS-Portal/wiki/Upload-Data-To-Portal#file-upload)
 
-- [Data Organization](https://github.com/coongroup/MS-Portal/wiki/Upload-Data-To-Portal#data-organization)
+- [Data Organization](https://github.com/coongroup/Argonaut/wiki/Upload-Data-To-Portal#data-organization)
 
-- [Grouping Replicates](https://github.com/coongroup/MS-Portal/wiki/Upload-Data-To-Portal#grouping-replicates)
+- [Grouping Replicates](https://github.com/coongroup/Argonaut/wiki/Upload-Data-To-Portal#grouping-replicates)
 
-- [Data Filtering](https://github.com/coongroup/MS-Portal/wiki/Upload-Data-To-Portal#data-filtering)
+- [Data Filtering](https://github.com/coongroup/Argonaut/wiki/Upload-Data-To-Portal#data-filtering)
 
-- [The Full Process](https://github.com/coongroup/MS-Portal/wiki/Upload-Data-To-Portal#the-full-process)
+- [The Full Process](https://github.com/coongroup/Argonaut/wiki/Upload-Data-To-Portal#the-full-process)
 
 ## Instructions
 
 ### File Upload
 
 <p align="center">
-    <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataUploadPage.png">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataUploadPage.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataUploadPage.png">
+    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/DataUploadPage.png">
+        <img src="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/DataUploadPage.png" href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/DataUploadPage.png">
     </a>
 </p>
 
@@ -40,8 +40,8 @@ The `Data Upload` tab found on the portal administration page can be accessed by
 ### Data Organization
 
 <p align="center">
-    <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataArrangementPage.png">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataArrangementPage.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataArrangementPage.png">
+    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/DataArrangementPage.png">
+        <img src="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/DataArrangementPage.png" href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/DataArrangementPage.png">
     </a>
 </p>
 
@@ -65,8 +65,8 @@ The `Data Upload` tab found on the portal administration page can be accessed by
 - After the data columns are moved into the correct categories, **replicates must be grouped into conditions** in the quantitative value table as shown below. 
 
 <p align="center">
-    <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/GroupingReplicates.gif">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/GroupingReplicates.gif" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/GroupingReplicates.gif">
+    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/GroupingReplicates.gif">
+        <img src="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/GroupingReplicates.gif" href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/GroupingReplicates.gif">
     </a>
 </p>
 
@@ -74,8 +74,8 @@ The `Data Upload` tab found on the portal administration page can be accessed by
 ### Data Filtering
 
 <p align="center">
-    <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataFilteringPage.png">
-    <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataFilteringPage.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataFilteringPage.png">
+    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/DataFilteringPage.png">
+    <img src="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/DataFilteringPage.png" href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/DataFilteringPage.png">
 </p>
 
 - If a column of unique identifier data or metadata contains values which can be mapped back to the sample organism, specifying which values are pertinent here will permit downstream GO analysis.
@@ -86,7 +86,7 @@ The `Data Upload` tab found on the portal administration page can be accessed by
 ### The Full Process
 
 <p align="center">
-    <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/FullUploadProcess.gif">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/FullUploadProcess.gif" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/FullUploadProcess.gif">
+    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/FullUploadProcess.gif">
+        <img src="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/FullUploadProcess.gif" href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/FullUploadProcess.gif">
     </a>
 </p>
