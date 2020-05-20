@@ -12,7 +12,7 @@ An example data portal can be accessed at https://www.coonlabdatadev.com/ using 
 > **Password:** password
 
 Please use this Wiki to answer any questions you may have about the software and it's utilities:
-* [Data Portal Overview](https://github.com/coongroup/Argonaut/wiki/Data-Upload)
+* [Data Portal Overview](https://github.com/coongroup/Argonaut/wiki/Overview)
 * [Create a New Data Portal](https://github.com/coongroup/Argonaut/wiki/Create-A-Data-Portal)
 * [Upload Data to a Data Portal](https://github.com/coongroup/Argonaut/wiki/Upload-Data-To-Portal)
 * [Invite Collaborators](https://github.com/coongroup/Argonaut/wiki/Invite-Collaborators)
