@@ -7,10 +7,11 @@ We have compiled Argonaut's source code into a Docker container to allow others 
 Run the following commands in docker to get Argonaut running on any computer running docker:
 
 ### Get image off DockerHub
-docker pull coongroup/argonaut:v1.0
+`docker pull coongroup/argonaut:v1.0`
 
 ### Run image and create container
-docker run -p 80:80 --name argonaut coongroup/argonaut:v1.0
+`docker run -p 80:80 --name argonaut coongroup/argonaut:v1.0`
+
 Different ports than port 80 can be chosen to allow multiple instances of data portals to be spawned.
 
 ### Navigate to Argonaut by using one of the following addresses.
