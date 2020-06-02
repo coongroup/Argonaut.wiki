@@ -202,8 +202,20 @@ This wiki page presents an overview of all the features which are embedded insid
 ### Gene Ontology Enrichment
 
 <p align="center">
-    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/ShareX_Nw0vb3GJbM.png">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/ShareX_Nw0vb3GJbM.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/ShareX_Nw0vb3GJbM.png">
+    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/GoEnrichment.png">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/GoEnrichment.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/GoEnrichment.png">
+    </a>
+</p>
+
+<p align="center">
+    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/GoEnrichmentAnalysis.png">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/GoEnrichmentAnalysis.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/GoEnrichmentAnalysis.png">
+    </a>
+</p>
+
+<p align="center">
+    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/GoEnrichmentResults.png">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/GoEnrichmentResults.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/GoEnrichmentResults.png">
     </a>
 </p>
 
