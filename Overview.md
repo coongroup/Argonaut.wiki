@@ -8,7 +8,7 @@ This wiki page presents an overview of all the features which are embedded insid
 
 - [Landing Page](https://github.com/coongroup/Argonaut/wiki/Overview#file-upload)
 
-- [Data Queries](https://github.com/coongroup/Argonaut/wiki/Overview#data-organization)
+- [Data Queries](https://github.com/coongroup/Argonaut/wiki/Overview#data-lookup)
 
 - [Volcano Plots](https://github.com/coongroup/Argonaut/wiki/Overview#grouping-replicates)
 
@@ -66,14 +66,19 @@ This wiki page presents an overview of all the features which are embedded insid
 
 ---
 
-- Each uploaded spreadsheet is considered to be a **`Set`** of data.
+### Data Lookup
 
-- **Currently only tab-delimited files are supported. This should be fixed in the near future to include all listed delimiters on the website.**
+<p align="center">
+    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/Data Lookup.png">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/Data Lookup.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/Data Lookup.png">
+    </a>
+</p>
 
-- Data can be grouped into different categories, or **`Branches`**. Each uploaded file will be arranged under the selected branch.
+- Argonaut provides method for researchers to query tabular subsets of data contained within the data portal using the **Data Lookup** tab. It is possible to aggregate and download quantitative data from any replicate, condition, set, or branch. Additionally, quantitative values for individual measurements can be queried. 
 
 ---
 ### Data Organization
+
 
 <p align="center">
     <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataArrangementPage.png">
