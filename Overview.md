@@ -18,21 +18,57 @@ This wiki page presents an overview of all the features which are embedded insid
 
 ## Instructions
 
-### File Upload
+### Data Portal Landing Page
 
 <p align="center">
-    <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataUploadPage.png">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataUploadPage.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataUploadPage.png">
+    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/ProjectDescription.png">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/ProjectDescription.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/ProjectDescription.png">
+    </a>
+</p>
+
+- On entering the data portal, a user is presented with a project description which should summarize the contents of the project.
+
+---
+
+<p align="center">
+    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/BranchOverview.png">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/BranchOverview.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/BranchOverview.png">
+    </a>
+</p>
+
+- Argonaut portals can contain multiple branches. Branches can be used to segregate data originating from different -omes (*i.e.* proteomics, lipidomics, ect). The user can swap between branches to get an overview of the data contained within each branch.
+
+---
+
+<p align="center">
+    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/ProjectTree.png">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/ProjectTree.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/ProjectTree.png">
+    </a>
+</p>
+
+- The hierarchical organisation of that data contained within the portal is visualized using the **Project Tree**. This tree is fully interactive, and each node can be shrunk or expanded by clicking the tree nodes, as seen below.
+
+<p align="center">
+    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/InteractiveProjectTree.gif">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/InteractiveProjectTree.gif" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/InteractiveProjectTree.gif">
     </a>
 </p>
 
 ---
 
-- The top section of this page allows a portal administrator to upload new quantitative values to the website as generic text-based spreadsheets.
+<p align="center">
+    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/SpreadsheetDownload.png">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/SpreadsheetDownload.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/SpreadsheetDownload.png">
+    </a>
+</p>
+
+- Any data that was uploaded to the data portal can be retrieved using this dropdown found at the bottom of the page. Note that these files may not necessarily be identical to the original uploaded file, as Argonaut only holds on to data that was saved to the data portal. If there were extra columns in the original uploaded file that were not saved, Argonaut will not be able to retrieve them at a later date. 
+
+---
 
 - Each uploaded spreadsheet is considered to be a **`Set`** of data.
 
-- **Currently only tab-delimited files are supported.**
+- **Currently only tab-delimited files are supported. This should be fixed in the near future to include all listed delimiters on the website.**
 
 - Data can be grouped into different categories, or **`Branches`**. Each uploaded file will be arranged under the selected branch.
 
