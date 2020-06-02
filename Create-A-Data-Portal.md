@@ -20,3 +20,15 @@ localhost (Linux/Windows 10. localhost)
 127.0.0.1 (Linux/Windows 10. localhost IPv4 address)
 
 192.168.99.100 (Windows 7. virtual machine IPv4 address. This may depend on your virtual machine configuration)
+
+### Access PhpMyAdmin for database administration
+
+Navigate to the PhpMyAdmin client in your web browser. The first part of the URL, again, depends on your Docker configuration.
+`localhost/phpmyadmin`
+
+Default username: `docker_user`
+Default password: `2ZLy.evYa[qu=$-6`
+
+These account credentials can easily be update via console commands inside the Docker container.
+
+
