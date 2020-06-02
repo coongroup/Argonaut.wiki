@@ -154,16 +154,57 @@ This wiki page presents an overview of all the features which are embedded insid
 
 ### Molecular Bar Charts
 
+<p align="center">
+    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/BarChart.png">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/BarChart.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/BarChart.png">
+    </a>
+</p>
+
+<p align="center">
+    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/BarChartLegend.png">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/BarChartLegend.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/BarChartLegend.png">
+    </a>
+</p>
+
+- The **Molecular Bar Charts** tab provides a method for researchers to select a single quantified biomolecule and plot it's fold change across all experimental conditions in a branch. The error bars represent +- one standard deviation of the quantitative measurements. These error bars can sometimes appear visually large, but remember the data is normalized to the control's abundance.
 ---
 
 ### Condition Condition Correlations
 
+<p align="center">
+    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/ConditionConditionCorrelation.png">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/ConditionConditionCorrelation.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/ConditionConditionCorrelation.png">
+    </a>
+</p>
+
+<p align="center">
+    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/ConditionConditionCorrelationLegend.png">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/ConditionConditionCorrelationLegend.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/ConditionConditionCorrelationLegend.png">
+    </a>
+</p>
+
+- **Condition-condition correlations** provide researchers a way to plot the biomolecular abundances of two experimental conditions against each other. Stefely, **et al.** found this style of analysis useful for gene deletion style experiments. 
+
+  - If two deleted genes cause biomolecule abundances to be strongly correlated or anti-correlated, they may be involved in the same biological pathways.
 ---
 
 ### Principal Component Analysis
 
+<p align="center">
+    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/PCA.png">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/PCA.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/PCA.png">
+    </a>
+</p>
+
+- Principal component analysis is a useful dimension reduction technique which can be used to infer causes of variance in a dataset. PCA can be visualized at both the experimental condition and experimental replicate level.
 ---
 
 ### Gene Ontology Enrichment
+
+<p align="center">
+    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/ShareX_Nw0vb3GJbM.png">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/ShareX_Nw0vb3GJbM.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/ShareX_Nw0vb3GJbM.png">
+    </a>
+</p>
 
 ---
