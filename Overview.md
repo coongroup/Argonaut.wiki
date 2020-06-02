@@ -69,12 +69,16 @@ This wiki page presents an overview of all the features which are embedded insid
 ### Data Lookup
 
 <p align="center">
-    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/Data Lookup.png">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/Data Lookup.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/Data Lookup.png">
+    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/InteractiveDataLookup.gif">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/InteractiveDataLookup.gif" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/InteractiveDataLookup.gif">
     </a>
 </p>
 
-- Argonaut provides method for researchers to query tabular subsets of data contained within the data portal using the **Data Lookup** tab. It is possible to aggregate and download quantitative data from any replicate, condition, set, or branch. Additionally, quantitative values for individual measurements can be queried. 
+- Argonaut provides method for researchers to query tabular subsets of data contained within the data portal using the **Data Lookup** tab. It is possible to aggregate and download quantitative data from any replicate, condition, set, or branch. 
+
+- Alternatively, quantitative values for an individual biomolecule can be queried across all conditions where it was quantified.
+
+- Additional data columns can be added or removed using the dropdown at the upper right corner of the results table.
 
 ---
 ### Data Organization
