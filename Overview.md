@@ -10,11 +10,17 @@ This wiki page presents an overview of all the features which are embedded insid
 
 - [Data Queries](https://github.com/coongroup/Argonaut/wiki/Overview#data-lookup)
 
-- [Volcano Plots](https://github.com/coongroup/Argonaut/wiki/Overview#grouping-replicates)
+- [Outlier Analysis](https://github.com/coongroup/Argonaut/wiki/Overview#outlier-analysis)
 
-- [Molecular Bar Charts](https://github.com/coongroup/Argonaut/wiki/Overview#data-filtering)
+- [Volcano Plots](https://github.com/coongroup/Argonaut/wiki/Overview#volcano-plots)
 
-- [The Full Process](https://github.com/coongroup/Argonaut/wiki/Overview#the-full-process)
+- [Molecular Bar Charts](https://github.com/coongroup/Argonaut/wiki/Overview#molecular-bar-charts)
+
+- [Condition-Condition Correlations](https://github.com/coongroup/Argonaut/wiki/Overview#condition-condition-correlations)
+
+- [Principal Component Analysis](https://github.com/coongroup/Argonaut/wiki/Overview#principal-component-analysis)
+
+- [Gene Ontology Enrichment](https://github.com/coongroup/Argonaut/wiki/Overview#gene-ontology-enrichment)
 
 ## Instructions
 
@@ -81,57 +87,39 @@ This wiki page presents an overview of all the features which are embedded insid
 - Additional data columns can be added or removed using the dropdown at the upper right corner of the results table.
 
 ---
-### Data Organization
 
+### Outlier Analysis
+<p align="center">
+    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/Outlier Analysis.png">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/Outlier Analysis.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/Outlier Analysis.png">
+    </a>
+</p>
+
+Outlier analysis can be used to quickly highlight differentially regulated biomolecules of interest. The algorithm used to determine significant outliers is described by Stefely, *et al.* in the manuscript [Mitochondrial protein functions elucidated by multi-omic mass spectrometry profiling](https://www.nature.com/articles/nbt.3683#Sec23). It is specifically described in Supplementary Note 2.
+---
+
+### Volcano Plots
 
 <p align="center">
-    <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataArrangementPage.png">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataArrangementPage.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataArrangementPage.png">
+    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/InteractiveDataLookup.gif">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/InteractiveDataLookup.gif" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/InteractiveDataLookup.gif">
     </a>
 </p>
 
 ---
 
-- After uploading a spreadsheet, the middle section of the page containing tables allows a project administrator to organize the data columns inside the spreadsheet into three different categories:
-
-> Unique Identifiers - Gene names, Uniprot entries, ect.
-
-> Metadata - Extra data belonging to each biomolecule
-
-> Quantitative values - The biomolecule abundances for each replicate.
-
-- Each column contained in the spreadsheet can be manually transferred into one of the above three categories using the arrow buttons.
-
-
+### Molecular Bar Charts
 
 ---
-### Grouping Replicates
 
-- After the data columns are moved into the correct categories, **replicates must be grouped into conditions** in the quantitative value table as shown below. 
-
-<p align="center">
-    <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/GroupingReplicates.gif">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/GroupingReplicates.gif" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/GroupingReplicates.gif">
-    </a>
-</p>
+### Condition Condition Correlations
 
 ---
-### Data Filtering
 
-<p align="center">
-    <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataFilteringPage.png">
-    <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataFilteringPage.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/DataFilteringPage.png">
-</p>
-
-- If a column of unique identifier data or metadata contains values which can be mapped back to the sample organism, specifying which values are pertinent here will permit downstream GO analysis.
-
-- If your data contains missing values, it is possible to filter out rows where a set % of values are missing across your entire dataset. Additionally, our platform can log 2 transform uploaded quantitative values to better visualize your results. Missing values can also be optionally imputed using a left-censered imputation method described elsewhere in this Wiki.
+### Principal Component Analysis
 
 ---
-### The Full Process
 
-<p align="center">
-    <a href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/FullUploadProcess.gif">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/FullUploadProcess.gif" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/FullUploadProcess.gif">
-    </a>
-</p>
+### Gene Ontology Enrichment
+
+---
