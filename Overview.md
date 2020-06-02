@@ -99,7 +99,8 @@ This wiki page presents an overview of all the features which are embedded insid
 
 - The algorithm used to determine significant outliers is described by Stefely, *et al.* in the manuscript [Mitochondrial protein functions elucidated by multi-omic mass spectrometry profiling](https://www.nature.com/articles/nbt.3683#Sec23). 
 
-  - The algorithm is specifically described in Supplementary Note 2. In short, Euclidean distance is calculated for the three largest fold changes where the p-value < 0.05 from the other biomolecules. One of the three largest fold change biomolecules with the greatest distance from all other points is returned as a significant outlier.
+  - The algorithm is specifically described in Supplementary Note 2. 
+  - In short, Euclidean distance is calculated for the three largest fold changes where the p-value < 0.05 from the other biomolecules. One of the three largest fold change biomolecules with the greatest distance from all other points is returned as a significant outlier.
 
 <p align="center">
     <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/Data Lookup.png">
@@ -121,10 +122,33 @@ This wiki page presents an overview of all the features which are embedded insid
 ### Volcano Plots
 
 <p align="center">
-    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/InteractiveDataLookup.gif">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/InteractiveDataLookup.gif" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/InteractiveDataLookup.gif">
+    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/VolcanoPlot.png">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/VolcanoPlot.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/VolcanoPlot.png">
     </a>
 </p>
+<p align="center">
+    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/VolcanoPlotLegend.png">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/VolcanoPlotLegend.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/VolcanoPlotLegend.png">
+    </a>
+</p>
+
+- Volcano plots are a staple method for visualizing large datasets. Biomolecule p-values are plotted against fold-change. It allows for quick identification of what biomolecules are differentially expressed for a given experimental condition.   
+
+<p align="center">
+    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/PlotSignificanceControls.png">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/PlotSignificanceControls.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/PlotSignificanceControls.png">
+    </a>
+</p>
+
+- Using the chart settings box, multiple testing correction can be conducted by selecting the appropriate box. Additionally, the plot scale can be fixed if desired.
+
+<p align="center">
+    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/VolcanoPlotControls.png">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/VolcanoPlotControls.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/VolcanoPlotControls.png">
+    </a>
+</p>
+
+- Specific biomolecules can be highlighted in the visualization using the data point search panel. Additionally, the chart tooltip can be customized using the tooltip customization panel. Many of these features are available for the other panels in Argonaut as well.
 
 ---
 
