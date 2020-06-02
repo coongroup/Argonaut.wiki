@@ -95,7 +95,27 @@ This wiki page presents an overview of all the features which are embedded insid
     </a>
 </p>
 
-Outlier analysis can be used to quickly highlight differentially regulated biomolecules of interest. The algorithm used to determine significant outliers is described by Stefely, *et al.* in the manuscript [Mitochondrial protein functions elucidated by multi-omic mass spectrometry profiling](https://www.nature.com/articles/nbt.3683#Sec23). It is specifically described in Supplementary Note 2.
+- Outlier analysis can be used to quickly highlight differentially regulated biomolecules of interest. 
+
+- The algorithm used to determine significant outliers is described by Stefely, *et al.* in the manuscript [Mitochondrial protein functions elucidated by multi-omic mass spectrometry profiling](https://www.nature.com/articles/nbt.3683#Sec23). 
+
+  - The algorithm is specifically described in Supplementary Note 2. In short, Euclidean distance is calculated for the three largest fold changes where the p-value < 0.05 from the other biomolecules. One of the three largest fold change biomolecules with the greatest distance from all other points is returned as a significant outlier.
+
+<p align="center">
+    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/Data Lookup.png">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/Data Lookup.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/Data Lookup.png">
+    </a>
+</p>
+
+- For a branch, outliers can be queried using the table shown above. The table can be sorted on any column.
+
+<p align="center">
+    <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/ShareX_Nw0vb3GJbM.png">
+        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/ShareX_Nw0vb3GJbM.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/ShareX_Nw0vb3GJbM.png">
+    </a>
+</p>
+
+- Possible outliers can be filtered using the control panel shown above. A user can specify requirements for minimum fold change or p-value. Additionally, multiple testing corrected p-values can be used.
 ---
 
 ### Volcano Plots
