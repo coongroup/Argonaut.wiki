@@ -28,7 +28,7 @@ This wiki page presents an overview of all the features which are embedded insid
 
 <p align="center">
     <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/ProjectDescription.png">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/ProjectDescription.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/ProjectDescription.png">
+        <img src="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/ProjectDescription.png" href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/ProjectDescription.png">
     </a>
 </p>
 
@@ -38,7 +38,7 @@ This wiki page presents an overview of all the features which are embedded insid
 
 <p align="center">
     <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/BranchOverview.png">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/BranchOverview.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/BranchOverview.png">
+        <img src="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/BranchOverview.png" href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/BranchOverview.png">
     </a>
 </p>
 
@@ -48,7 +48,7 @@ This wiki page presents an overview of all the features which are embedded insid
 
 <p align="center">
     <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/ProjectTree.png">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/ProjectTree.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/ProjectTree.png">
+        <img src="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/ProjectTree.png" href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/ProjectTree.png">
     </a>
 </p>
 
@@ -56,7 +56,7 @@ This wiki page presents an overview of all the features which are embedded insid
 
 <p align="center">
     <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/InteractiveProjectTree.gif">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/InteractiveProjectTree.gif" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/InteractiveProjectTree.gif">
+        <img src="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/InteractiveProjectTree.gif" href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/InteractiveProjectTree.gif">
     </a>
 </p>
 
@@ -64,7 +64,7 @@ This wiki page presents an overview of all the features which are embedded insid
 
 <p align="center">
     <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/SpreadsheetDownload.png">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/SpreadsheetDownload.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/SpreadsheetDownload.png">
+        <img src="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/SpreadsheetDownload.png" href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/SpreadsheetDownload.png">
     </a>
 </p>
 
@@ -76,7 +76,7 @@ This wiki page presents an overview of all the features which are embedded insid
 
 <p align="center">
     <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/InteractiveDataLookup.gif">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/InteractiveDataLookup.gif" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/InteractiveDataLookup.gif">
+        <img src="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/InteractiveDataLookup.gif" href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/InteractiveDataLookup.gif">
     </a>
 </p>
 
@@ -91,7 +91,7 @@ This wiki page presents an overview of all the features which are embedded insid
 ### Outlier Analysis
 <p align="center">
     <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/Outlier Analysis.png">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/Outlier Analysis.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/Outlier Analysis.png">
+        <img src="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/Outlier Analysis.png" href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/Outlier Analysis.png">
     </a>
 </p>
 
@@ -104,7 +104,7 @@ This wiki page presents an overview of all the features which are embedded insid
 
 <p align="center">
     <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/Data Lookup.png">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/Data Lookup.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/Data Lookup.png">
+        <img src="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/Data Lookup.png" href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/Data Lookup.png">
     </a>
 </p>
 
@@ -112,7 +112,7 @@ This wiki page presents an overview of all the features which are embedded insid
 
 <p align="center">
     <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/ShareX_Nw0vb3GJbM.png">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/ShareX_Nw0vb3GJbM.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/ShareX_Nw0vb3GJbM.png">
+        <img src="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/ShareX_Nw0vb3GJbM.png" href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/ShareX_Nw0vb3GJbM.png">
     </a>
 </p>
 
@@ -123,12 +123,12 @@ This wiki page presents an overview of all the features which are embedded insid
 
 <p align="center">
     <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/VolcanoPlot.png">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/VolcanoPlot.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/VolcanoPlot.png">
+        <img src="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/VolcanoPlot.png" href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/VolcanoPlot.png">
     </a>
 </p>
 <p align="center">
     <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/VolcanoPlotLegend.png">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/VolcanoPlotLegend.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/VolcanoPlotLegend.png">
+        <img src="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/VolcanoPlotLegend.png" href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/VolcanoPlotLegend.png">
     </a>
 </p>
 
@@ -136,7 +136,7 @@ This wiki page presents an overview of all the features which are embedded insid
 
 <p align="center">
     <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/PlotSignificanceControls.png">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/PlotSignificanceControls.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/PlotSignificanceControls.png">
+        <img src="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/PlotSignificanceControls.png" href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/PlotSignificanceControls.png">
     </a>
 </p>
 
@@ -144,7 +144,7 @@ This wiki page presents an overview of all the features which are embedded insid
 
 <p align="center">
     <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/VolcanoPlotControls.png">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/VolcanoPlotControls.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/VolcanoPlotControls.png">
+        <img src="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/VolcanoPlotControls.png" href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/VolcanoPlotControls.png">
     </a>
 </p>
 
@@ -156,13 +156,13 @@ This wiki page presents an overview of all the features which are embedded insid
 
 <p align="center">
     <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/BarChart.png">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/BarChart.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/BarChart.png">
+        <img src="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/BarChart.png" href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/BarChart.png">
     </a>
 </p>
 
 <p align="center">
     <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/BarChartLegend.png">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/BarChartLegend.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/BarChartLegend.png">
+        <img src="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/BarChartLegend.png" href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/BarChartLegend.png">
     </a>
 </p>
 
@@ -173,26 +173,26 @@ This wiki page presents an overview of all the features which are embedded insid
 
 <p align="center">
     <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/ConditionConditionCorrelation.png">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/ConditionConditionCorrelation.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/ConditionConditionCorrelation.png">
+        <img src="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/ConditionConditionCorrelation.png" href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/ConditionConditionCorrelation.png">
     </a>
 </p>
 
 <p align="center">
     <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/ConditionConditionCorrelationLegend.png">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/ConditionConditionCorrelationLegend.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/ConditionConditionCorrelationLegend.png">
+        <img src="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/ConditionConditionCorrelationLegend.png" href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/ConditionConditionCorrelationLegend.png">
     </a>
 </p>
 
 - **Condition-condition correlations** provide researchers a way to plot the biomolecular abundances of two experimental conditions against each other. Stefely, **et al.** found this style of analysis useful for gene deletion style experiments. 
 
-  - If two deleted genes cause biomolecule abundances to be strongly correlated or anti-correlated, they may be involved in the same biological pathways.
+  - For example, if two deleted genes cause biomolecule abundances to be strongly correlated or anti-correlated, they may be involved in the regulation of the same biological pathway(s).
 ---
 
 ### Principal Component Analysis
 
 <p align="center">
     <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/PCA.png">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/PCA.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/PCA.png">
+        <img src="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/PCA.png" href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/PCA.png">
     </a>
 </p>
 
@@ -201,21 +201,66 @@ This wiki page presents an overview of all the features which are embedded insid
 
 ### Gene Ontology Enrichment
 
+- Gene Ontology is useful for determining if a set of genes with known functionality are enriched in a particular dataset.
+
+- Argonaut uses a Fisher's exact test along with multiple hypothesis correction to determine the significance of an enrichment.
+
+- Argonaut current supports GO enrichment (using UniProt identifiers) for proteomics data derived from the following organism types:
+    
+    -*Arabidopsis thaliana*
+
+    -*Caenorhabditis elegans*
+
+    -*Danio rerio*
+
+    -*Drosophila melanogaster*
+
+    -*Escherchia coli*
+
+    -*Homo sapiens*
+
+    -*Mus musculus*
+
+    -*Rattus norvegicus*
+
+    -*Saccharomyces cerevisiae*
+
+    -*Schizosaccharomyces pombe*
+
+    -*Zymomonas mobilis*
+
+
 <p align="center">
     <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/GoEnrichment.png">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/GoEnrichment.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/GoEnrichment.png">
+        <img src="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/GoEnrichment.png" href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/GoEnrichment.png">
     </a>
 </p>
+
+---
+
+- The control panel shown below can be used to conduct a GO analysis for either a single condition or all experimental conditions contained within the branch. 
+
+- A sub-population of profiled protein data can be tested to see if it is significantly enriched for a particular GO term by specifying:
+
+   1) The sub-population by selecting a fold-change cut-off. 
+
+   2) A significance threshold. 
+
+- Previously conducted GO enrichments can be queried by using the 'Results' dropdown.
 
 <p align="center">
     <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/GoEnrichmentAnalysis.png">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/GoEnrichmentAnalysis.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/GoEnrichmentAnalysis.png">
+        <img src="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/GoEnrichmentAnalysis.png" href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/GoEnrichmentAnalysis.png">
     </a>
 </p>
 
+---
+
+- When GO enrichment results are selected, the table shown below is populated with GO terms which were enriched in this condition. When a row is selected, proteins containing associations with the selected GO term are highlighted in the volcano plot.
+
 <p align="center">
     <a href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/GoEnrichmentResults.png">
-        <img src="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/GoEnrichmentResults.png" href="https://github.com/coongroup/MS-Portal/blob/master/Wiki%20Images/GoEnrichmentResults.png">
+        <img src="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/GoEnrichmentResults.png" href="https://github.com/coongroup/Argonaut/blob/master/Wiki%20Images/GoEnrichmentResults.png">
     </a>
 </p>
 
