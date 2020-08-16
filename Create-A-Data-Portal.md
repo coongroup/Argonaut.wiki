@@ -18,7 +18,7 @@ Argonaut needs the below system requirements to be met to properly function. Arg
 
 ## Directions
 You can watch our video tutorial on YouTube for step-by-step instructions for how to set up the Argonaut Docker image on AWS here:
-[https://www.youtube.com/watch?v=awFLzy0XwXo](https://www.youtube.com/watch?v=awFLzy0XwXo).
+[https://youtu.be/-j9Vb8aiwzA](https://youtu.be/-j9Vb8aiwzA).
 
 *or*
 
