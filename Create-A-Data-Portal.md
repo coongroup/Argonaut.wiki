@@ -25,10 +25,10 @@ You can watch our video tutorial on YouTube for step-by-step instructions for ho
 On a PC with the Docker client or Docker toolbox installed:
 
 ### Get image off DockerHub
-`docker pull coongroup/argonaut:v2.0`
+`docker pull coonlabs/argonaut:v2.0`
 
 ### Run image and create container
-`docker run -p 80:80 --name argonaut coongroup/argonaut:v2.0`
+`docker run -p 80:80 --name argonaut coonlabs/argonaut:v2.0`
 
 Different ports than port 80 can be chosen to allow multiple instances of data portals to be spawned.
 
