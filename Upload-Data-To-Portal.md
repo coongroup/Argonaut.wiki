@@ -4,6 +4,8 @@
 
 The `Data Upload` tab found on the portal administration page can be accessed by any user with edit permissions to upload new quantitative spreadsheets. A delimited text file containing your quantitative data can be uploaded, and data columns can be categorized as unique identifiers, metadata, or quantitative data. Conditions then can manually be grouped together, and data filtering settings or data transformations can be specified. Uploaded data then undergoes brief statistical analysis and is stored in a MySQL database for later querying. 
 
+We provide example upload files in this repository that have already been log<sub>2</sub>-transformed and have had all missing values imputed. If you're following the steps below with these files, we suggest you do not log<sub>2</sub>-transform the data again.
+
 ## Contents
 
 - [File Upload](https://github.com/coongroup/MS-Portal/wiki/Upload-Data-To-Portal#file-upload)
@@ -57,8 +59,6 @@ The `Data Upload` tab found on the portal administration page can be accessed by
 
 - Each column contained in the spreadsheet can be manually transferred into one of the above three categories using the arrow buttons.
 
-
-
 ---
 ### Grouping Replicates
 
@@ -80,7 +80,13 @@ The `Data Upload` tab found on the portal administration page can be accessed by
 
 - If a column of unique identifier data or metadata contains values which can be mapped back to the sample organism, specifying which values are pertinent here will permit downstream GO analysis.
 
-- If your data contains missing values, it is possible to filter out rows where a set % of values are missing across your entire dataset. Additionally, our platform can log 2 transform uploaded quantitative values to better visualize your results. Missing values can also be optionally imputed using a left-censered imputation method described elsewhere in this Wiki.
+- If your data contains missing values, it is possible to filter out rows where a set % of values are missing across your entire dataset. 
+    
+    - Our platform requires you to log<sub>2</sub>-transform uploaded quantitative values to better visualize your results. This can be done automatically during the upload process, or it can be done externally by you.
+
+    - If your data is already log<sub>2</sub>-transformed before upload, make sure to uncheck the optional log<sub>2</sub> box.
+
+- Missing values can also be optionally imputed using a left-censored imputation method described in the manuscript.
 
 ---
 ### The Full Process
